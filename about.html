@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Aditya Ghogare</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <meta property="og:title" content="About | Aditya Ghogare">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://adityaghogare.com/edited_author_portrait.png">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+
+    <header class="site-header dark-mode-nav">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                            <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-container" style="max-width: 1000px;">
+        <h1 class="page-title" style="margin-bottom: 2rem;">The Ethos</h1>
+        
+        <div class="ethos-grid" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; align-items: start; margin-top: 4rem;">
+            <div>
+                <img src="./edited_author_portrait.png" alt="Aditya Ghogare" style="width: 100%; border-radius: 2px; filter: grayscale(20%);">
+            </div>
+            <div class="text-column" style="margin: 0;">
+                <h3 style="font-family: var(--font-display); font-size: 2rem; color: var(--text-accent); margin-bottom: 1.5rem; text-transform: none; font-style: italic;">Observing the Quiet Architecture</h3>
+                <p>I am a writer and observer focused on the unseen lines that connect human experience. My work is not loud; it is deliberate.</p>
+                <p>Whether examining the mechanics of a recurring conversation, the precise weight of an unspoken pause, or the intricate geometry of human relationships, my goal is always clarity over volume.</p>
+                <p>In an era obsessed with immediate, disposable content, my writing serves as an archive of deep, considered thought. I strip away the superfluous. I build texts that are structurally sound and psychologically potent.</p>
+                <p>Precision is not a style. It is a necessity.</p>
+                
+                <div style="margin-top: 3rem;">
+                    <a href="writing.html" class="btn-primary" style="padding: 1rem 2rem; font-size: 0.9rem;">Read the Archives</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">&copy; 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+    <button id="backToTop" class="back-to-top" title="Go to top">&uarr;</button>
+    <script src="editorial.js"></script>
+</body>
+</html>
+
+
+
+
+

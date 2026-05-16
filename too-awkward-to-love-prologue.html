@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prologue | Too Awkward To Love</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <meta property="og:title" content="Prologue | Too Awkward To Love">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://adityaghogare.com/edited_author_portrait.png">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <header class="site-header">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                            <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-container">
+        
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <a href="book-too-awkward-to-love.html" style="font-family: var(--font-body); font-size: 0.9rem; letter-spacing: 2px;">&larr; CHAPTER INDEX</a>
+        </div>
+
+        <article class="article-content" style="max-width: 800px; margin: 0 auto;">
+            <header class="article-header" style="text-align: center; margin-bottom: 4rem;">
+                <span class="blog-meta">Too Awkward To Love</span>
+                <h1 style="font-weight: 600; font-size: 3rem; margin-top: 1rem;">PROLOGUE</h1>
+            </header>
+            
+            <div style="font-family: var(--font-body); font-size: 1.15rem; line-height: 1.8; color: var(--text-primary);">
+<p>You know those guys who can walk up to any girl, flash a smile, and suddenly she’s laughing at jokes which aren’t even funny? Yeah, that’s me- Aditya. I’m the guy who can pull off cheesy one-liners without flinching. I could probably flirt my way out of a maths test if I tried hard enough. But here’s the catch, there’s this one girl. The one I actually like. And every time she’s around, I turn into a malfunctioning robot. Smooth? Not even close.<br>Meanwhile, my friends? A circus act.<br>Tom’s the motivational speaker of the group- a TED talks in the human form. He will hype you with small things. “You can do this, bro. You are just walking to the canteen, but you are walking like a king!!” Real uplifting, until you realise he’s never actually had a real conversation with a girl that didn’t involve ordering food.<br>Then there’s Joey. Poor guy. The moment girl wanders or even exist in his space, he freezes like someone hit the pause button. Once, a girl asked him for a pen. He handed her his entire pencil case and whispered, “Take it all, please”. He hasn’t spoken to her since.<br>And finally, there’s Barney. Oh, Barney. He think’s he is a player. The guy walks into a class like he’s starring in his own romcom, convinced he can charm anyone. Spoiler: he can’t. One time he tried to wink at a girl and accidentally winked at her mom. We still bring that up.<br>Despite all this, we were the kings of the back row- the pranksters, the chaos bringers. The teachers either loved us or prayed for their early retirement. But somehow, I was the only one who actually scored decent grades, much to confuse everyone.<br>So yeah, life at school? Absolute madness. And the best part? We wouldn’t change a thing.<br>Except maybe… I’d really like to talk to her without sounding like I forgot how words works.</p>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-top: 5rem; border-top: 1px solid var(--text-accent); padding-top: 2rem;">
+                <span style='width: 100px;'></span>
+                <a href='too-awkward-to-love-ch1.html' class='btn-primary'>Next Chapter &rarr;</a>
+            </div>
+        
+            <div class="author-signature fade-in">solivagant</div>
+        </article>
+    </main>
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">&copy; 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+    <button id="backToTop" class="back-to-top" title="Go to top">&uarr;</button>
+    <script src="editorial.js"></script>
+</body>
+</html>
+

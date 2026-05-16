@@ -1,0 +1,59 @@
+<!DOCTYPE html>\n<html lang="en"><head></head><body>\n
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Other Works | Aditya Ghogare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Courier+Prime&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+
+
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <header class="site-header">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-container fade-in">
+        <h1 class="page-title">Other Works</h1>
+        <p style="text-align: center; color: var(--text-muted); font-family: var(--font-body); margin-top: -2rem; margin-bottom: 4rem;">Miscellanea &amp; fragments</p>
+        
+        <div class="blog-list" style="display: grid; grid-template-columns: 1fr; gap: 2rem; max-width: 800px; margin: 0 auto;"><a href="am i god.html" class="blog-card" style="padding: 2.5rem; text-align: left; display: block; text-decoration: none;"><h2 style="font-weight: 600; font-size: 2rem; margin: 0px 0px 1rem; color: var(--text-primary);">Am I God?</h2><p style="font-family: var(--font-body); color: var(--text-muted); margin: 0px 0px 1.5rem; line-height: 1.7;">Read piece...</p></a><a href="the cleansing blueprint.html" class="blog-card" style="padding: 2.5rem; text-align: left; display: block; text-decoration: none;"><h2 style="font-weight: 600; font-size: 2rem; margin: 0px 0px 1rem; color: var(--text-primary);">The Cleansing Blueprint</h2><p style="font-family: var(--font-body); color: var(--text-muted); margin: 0px 0px 1.5rem; line-height: 1.7;">Read piece...</p></a>
+            
+            <a href="other-works-podcast.html" class="blog-card" style="padding: 2.5rem; text-align: left; display: block; text-decoration: none;">
+                <div style="margin-bottom: 1rem;">
+                    <span style="font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-accent);">#Podcast Script</span>
+                </div>
+                <h2 style="font-weight: 600; font-size: 2rem; margin: 0 0 1rem 0; color: var(--text-primary);">On Faith, Silence, and the Ways We Learn to Call Inaction Wisdom</h2>
+                <p style="font-family: var(--font-body); color: var(--text-muted); margin: 0 0 1.5rem 0; line-height: 1.7;">Through honest, uncomfortable conversation, the podcast questions how ideas like karma, forgiveness, patience, and faith are often used to avoid action rather than demand courage. It looks at moments we recognize too well...</p>
+                <p style="font-family: var(--font-body); color: #c80000; font-weight: bold; margin: 0;">Disclaimer: dark, controversial</p>
+            </a>
+            
+        </div>
+    </main>
+
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">© 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+    <button id="backToTop" class="back-to-top" title="Go to top">↑</button>
+    <script src="editorial.js"></script>
+
+
+</body></html>

@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Weight of Measured Things | Aditya Ghogare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <meta property="og:title" content="The Weight of Measured Things | Aditya Ghogare">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://adityaghogare.com/edited_author_portrait.png">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <header class="site-header">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                            <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-container">
+        <article>
+            <header class="article-header">
+                <span class="blog-meta">Blogs</span>
+                <h1>The Weight of Measured Things</h1>
+            </header>
+            <div class="article-content">
+                <p>The Weight of Measured Things</p>
+                <p>People talk about emotional intelligence like it’s trick you can learn. They make it sound deliberate, breathe, observe, respond. But it isn’t that neat. It’s the show discipline of not letting every internal tremor reach the surface. Most of what gets called maturity is just calibration, learning how much of yourself to show before the room starts to tilt.</p>
+                <p>High EQ, low EQ, those are just number people use when they want emotion to sound like science ig. In practice it’s less precise. You just develop a sense of weight, how heavy anger feels before it spills, how far empathy can stretch before it turns into pity, how much honesty can ruins comfort. The good part of understanding your own reactions is that you stop being surprised by them. The bad part is you start watching them instead of feeling them.</p>
+                <p>I’ve noticed people confuse control with coldness. They think restraint means absence. It doesn’t. It means you can hear the noise inside and still decide which sound to play. It’s not suppression, it’s composition. But it costs you spontaneity. Once you start measuring emotion, it rarely returns unmeasured.</p>
+                <p>Real EQ isn’t about kindness. It’s about precision. Knowing when truth helps and when it just makes you look cruel. Knowing when to speak and when to let silence do the work. And it’s not noble, it’s maintenance. You keep your voice steady because chaos embarrasses you now.</p>
+                <p>Sometimes I miss being less composed. There’s a clarity in unfiltered reaction that intelligence ruins. You can’t unlearn awareness. You can only fake impulsiveness for people who still mistake volume of sincerity.</p>
+                <p>The hardest part is empathy. You start seeing too much of other people’s machinery, their reasons, fears, justifications. It makes forgiveness easy but affection difficult. You stop taking offense because you understand too well, and understanding softens everything, even resentment. But it also leaves you detached, like a scientist too fascinated by the mechanism to feel the injury.</p>
+                
+            </div>
+        
+            <div class="author-signature fade-in">solivagant</div>
+        </article>
+    </main>
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">&copy; 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+    <button id="backToTop" class="back-to-top" title="Go to top">&uarr;</button>
+    <script src="editorial.js"></script>
+</body>
+</html>
+

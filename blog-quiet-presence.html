@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiet Presence | Aditya Ghogare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <meta property="og:title" content="Quiet Presence | Aditya Ghogare">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://adityaghogare.com/edited_author_portrait.png">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <header class="site-header">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                            <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-container">
+        
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <a href="blogs.html" style="font-family: var(--font-body); font-size: 0.9rem; letter-spacing: 2px;">&larr; BACK TO ESSAYS & REFLECTIONS</a>
+        </div>
+
+        <article class="article-content" style="max-width: 800px; margin: 0 auto;">
+            <header class="article-header" style="text-align: center; margin-bottom: 3rem;">
+                <h1 style="font-weight: 600; font-size: 3rem; margin-top: 1rem;">Quiet Presence</h1>
+                <h3 style="font-family: var(--font-body); font-style: italic; color: var(--text-muted); margin-top: 1rem; font-size: 1.4rem;">Why some conversations just need space to exist</h3>
+            </header>
+
+            <img src="./quiet-presence.jpg" alt="Quiet Presence" style="width: 100%; height: auto; max-height: 500px; object-fit: cover; margin-bottom: 4rem; border: 1px solid var(--text-accent);">
+            
+            <div style="font-family: var(--font-body); font-size: 1.15rem; line-height: 1.8; color: var(--text-primary); text-align: left;">
+                <p>I’ve noticed something about myself when it comes to her, I listen. Properly. Not because I’m some professional listener or anything, but because somehow, when she starts talking, I naturally slow down and stay. I don’t rush the conversation. I don’t try to fix everything immediately. I just… stay with it.</p>
+                <p>She has this way of talking where one thought quietly turns into another, and somewhere in between, you realize she wasn’t just talking, she was trusting you with a piece of her day, her mood, her mind. And I take that seriously, even when I pretend I’m being casual about it.</p>
+                <p>Most of the time, I don’t even give grand advice. I just listen, nod, sometimes ask the right question at the right moment. And strangely, that’s enough. Not every conversation needs solutions. Some just need space to exist.</p>
+                <p>I do notice her smile too. The kind that shows up when she finally feels lighter after talking. That’s usually how I know the conversation has done its job. It’s not dramatic, not loud, just a simple signal that things feel okay again, at least for now.</p>
+                <p>What makes this friendship important to me isn’t big emotional moments. It’s the ordinary ones. Random talks. Small vents. Comfortable silences. Knowing that I can listen without judgement, and she can speak without hesitation.</p>
+                <p>I’m not perfect at it, but I try. And in my own quiet way, that’s how she’s become important in my life, through conversations that were never meant to be special, but somehow always mattered.</p>
+            </div>
+        
+            <div class="author-signature fade-in">solivagant</div>
+        </article>
+    </main>
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">&copy; 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+    <button id="backToTop" class="back-to-top" title="Go to top">&uarr;</button>
+    <script src="editorial.js"></script>
+</body>
+</html>
+

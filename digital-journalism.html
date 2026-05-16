@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Journalism | Aditya Ghogare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <meta property="og:title" content="Digital Journalism | Aditya Ghogare">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://adityaghogare.com/edited_author_portrait.png">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <header class="site-header">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-container">
+        <h1 class="page-title">Digital Journalism</h1>
+        <p style="text-align: center; font-family: var(--font-body); color: var(--text-muted); margin-top: -2rem; margin-bottom: 4rem;">Investigative narratives & reports</p>
+        
+        <div class="blog-list" style="display: flex; flex-direction: column; gap: 2rem;">
+            <a href="journalism-when-freedom-got-drunk.html" class="blog-card fade-in" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; gap: 0; transition: opacity 0.3s ease; border-top: 5px solid var(--text-accent);">
+                <div style="padding: 2.5rem; display: flex; flex-direction: column; gap: 1rem; text-align: left;">
+                    <h2 style="font-weight: 600; font-size: 1.8rem; margin: 0;">When Freedom Got Drunk on Itself</h2>
+                    <p style="font-family: var(--font-body); font-style: italic; color: var(--text-muted); margin: 0;">What happens when freedom outpaces intelligence</p>
+                    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                        <span class="read-time">4 min read</span>
+                        <span style="font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-accent);">#Journalism</span>
+                    </div>
+                </div>
+            </a>
+            
+            <a href="journalism-suffocating-by-accident.html" class="blog-card fade-in" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; gap: 0; transition: opacity 0.3s ease; border-top: 5px solid var(--text-accent);">
+                <div style="padding: 2.5rem; display: flex; flex-direction: column; gap: 1rem; text-align: left;">
+                    <h2 style="font-weight: 600; font-size: 1.8rem; margin: 0;">We’re Not Suffocating by Accident. We’re Being Sacrificed</h2>
+                    <p style="font-family: var(--font-body); font-style: italic; color: var(--text-muted); margin: 0;">The normalization of a public health emergency in Delhi</p>
+                    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                        <span class="read-time">3 min read</span>
+                        <span style="font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-accent);">#Journalism</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">&copy; 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+    <button id="backToTop" class="back-to-top" title="Go to top">&uarr;</button>
+    <script src="editorial.js"></script>
+</body>
+</html>

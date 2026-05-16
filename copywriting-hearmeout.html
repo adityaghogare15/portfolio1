@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HearMeOut Case Study | Aditya Ghogare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <style>
+        .copy-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+        .copy-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; }
+        
+        .mockup-card {
+            background: var(--bg-secondary);
+            border: 1px solid rgba(128,128,128,0.1);
+            border-radius: 12px;
+            padding: 3.5rem;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .mockup-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            border-color: rgba(128,128,128,0.25);
+        }
+        .mockup-label {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-accent);
+            margin-bottom: 2rem;
+            display: inline-block;
+            border-bottom: 1px solid rgba(128,128,128,0.2);
+            padding-bottom: 0.5rem;
+        }
+
+        @media(max-width: 768px) {
+            .copy-grid-2, .copy-grid-3 { grid-template-columns: 1fr; }
+            .tagline-stack p { font-size: 1.5rem !important; }
+            .hero-btns { flex-direction: column; }
+            .mockup-card { padding: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <header class="site-header">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-container" style="max-width: 1000px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <a href="copywriting.html" style="font-family: var(--font-body); font-size: 0.9rem; letter-spacing: 2px;">&larr; BACK TO COPYWRITING</a>
+        </div>
+
+        <!-- Case Study Header -->
+        <header class="article-header fade-in" style="text-align: center; margin-bottom: 5rem;">
+            <p style="font-family: var(--font-body); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; color: var(--text-accent); margin-bottom: 1rem;">Case Study</p>
+            <h1 style="font-weight: 600; font-size: 3.5rem; margin-top: 0; line-height: 1.1;">HearMeOut</h1>
+            <h3 style="font-family: var(--font-body); font-style: italic; color: var(--text-muted); margin-top: 1.5rem; font-size: 1.3rem; max-width: 600px; margin-left: auto; margin-right: auto;">Multi-format copywriting spanning platform UX, performance ads, lifecycle emails, and brand messaging.</h3>
+        </header>
+
+        <article class="article-content">
+            
+            <!-- 01 & 04 Product & Web -->
+            <section class="copy-block fade-in" style="margin-bottom: 2rem;">
+                <div class="mockup-card" style="text-align: center;">
+                    <span class="mockup-label">01. Positioning & Value Proposition</span>
+                    <div style="font-family: var(--font-body); font-size: 1.3rem; line-height: 1.8; color: var(--text-primary); max-width: 700px; margin: 0 auto;">
+                        <p>HearMeOut is a dual-sided digital platform connecting writers with startups. It enables writers to showcase portfolios and secure paid opportunities, while granting businesses curated access to discover, hire, and collaborate efficiently.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="copy-block fade-in" style="margin-bottom: 2rem;">
+                <div class="mockup-card" style="text-align: center; padding: 5rem 2rem;">
+                    <span class="mockup-label">02. Landing Page Hero</span>
+                    <h2 style="font-size: 3.5rem; font-weight: 600; margin: 1rem 0 1.5rem 0; line-height: 1.1;">Where Writers Get Paid.<br>Where Ideas Get Said Right.</h2>
+                    <p style="font-size: 1.25rem; font-family: var(--font-body); color: var(--text-muted); max-width: 500px; margin: 0 auto 3rem auto; line-height: 1.6;">HearMeOut connects skilled writers with startups that need real, impactful content — without the chaos.</p>
+                    <div class="hero-btns" style="display: flex; gap: 1rem; justify-content: center;">
+                        <button style="padding: 1rem 2.5rem; background: var(--text-primary); color: var(--bg-primary); border: none; font-family: var(--font-body); text-transform: uppercase; letter-spacing: 1px; border-radius: 4px; font-weight: 600;">Join as Writer</button>
+                        <button style="padding: 1rem 2.5rem; background: transparent; color: var(--text-primary); border: 1px solid var(--text-primary); font-family: var(--font-body); text-transform: uppercase; letter-spacing: 1px; border-radius: 4px;">Hire a Writer</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ad Copy & Social -->
+            <div class="copy-grid-2 fade-in" style="margin-bottom: 2rem;">
+                <div class="mockup-card">
+                    <span class="mockup-label">03. Social Ad Copy</span>
+                    <div style="font-family: var(--font-body); font-size: 1.1rem; line-height: 1.7;">
+                        <p style="margin-top: 0;">You’re not “bad at content.”<br>You just don’t have the right writer.</p>
+                        <p>Or worse—<br>You are the writer, and no one’s paying attention.</p>
+                        <p>Fix both.</p>
+                        <hr style="border: none; border-top: 1px solid rgba(128,128,128,0.1); margin: 2rem 0;">
+                        <h3 style="margin: 0 0 1rem 0; font-size: 1.4rem;">Find Writers. Get Found.</h3>
+                        <button style="width: 100%; padding: 1rem; background: var(--text-accent); color: var(--bg-primary); border: none; font-weight: bold; cursor: pointer; border-radius: 4px; text-transform: uppercase; letter-spacing: 1px;">Sign Up Now</button>
+                    </div>
+                </div>
+
+                <div class="mockup-card" style="display: flex; flex-direction: column;">
+                    <span class="mockup-label">04. Organic Social Post</span>
+                    <div style="font-family: var(--font-body); font-size: 1.3rem; font-style: italic; line-height: 1.7; flex: 1; display: flex; flex-direction: column; justify-content: center;">
+                        <p style="margin-top: 0;">Everyone says “content is king.”</p>
+                        <p>But no one tells you<br>bad content kills faster than no content.</p>
+                        <p>That’s why HearMeOut exists.</p>
+                        <p style="margin-bottom: 0;">To make sure what you say<br>actually lands.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Email Sequences -->
+            <div class="copy-grid-2 fade-in" style="margin-bottom: 2rem;">
+                <div class="mockup-card" style="font-family: 'Courier Prime', monospace; font-size: 0.95rem;">
+                    <span class="mockup-label">05. B2B Cold Outreach Email</span>
+                    <p style="margin-top: 0; color: var(--text-muted);"><strong>Subject:</strong> Your content feels off. Here’s why.</p>
+                    <hr style="border: none; border-top: 1px solid rgba(128,128,128,0.1); margin: 1.5rem 0;">
+                    <p>Hi,</p>
+                    <p>Most startups don’t have a content problem.<br>They have a voice problem.</p>
+                    <p>HearMeOut helps you find writers who actually match your brand — not just fill space with words.</p>
+                    <p>If you’re looking to improve your content without wasting time on the wrong hires, this might help.</p>
+                    <p>Let me know if you want access.</p>
+                    <p style="margin-bottom: 0;">– Team HearMeOut</p>
+                </div>
+
+                <div class="mockup-card" style="font-family: 'Courier Prime', monospace; font-size: 0.95rem;">
+                    <span class="mockup-label">06. Writer Lifecycle Email</span>
+                    <p style="margin-top: 0; color: var(--text-muted);"><strong>Subject:</strong> You’ve been writing. Now get paid for it.</p>
+                    <hr style="border: none; border-top: 1px solid rgba(128,128,128,0.1); margin: 1.5rem 0;">
+                    <p>Hey,</p>
+                    <p>If you’ve got drafts sitting in your notes,<br>you’re already doing the hard part.</p>
+                    <p>HearMeOut helps you turn that into real opportunities — gigs, exposure, and growth.</p>
+                    <p>No noise. Just access.</p>
+                    <p style="margin-bottom: 0;">Join us.</p>
+                </div>
+            </div>
+
+            <!-- Brochure Layout -->
+            <section class="copy-block fade-in" style="margin-bottom: 2rem;">
+                 <div class="copy-grid-3">
+                     <div class="mockup-card" style="text-align: center; display: flex; flex-direction: column; min-height: 350px;">
+                         <span class="mockup-label" style="margin-bottom: auto;">07. Tri-Fold (Front)</span>
+                         <div style="margin-top: auto; margin-bottom: auto;">
+                             <h3 style="font-size: 1.8rem; margin: 0 0 1rem 0; font-family: var(--font-display);">HearMeOut</h3>
+                             <p style="font-family: var(--font-body); font-style: italic; color: var(--text-muted); margin: 0;">Where Creativity Meets Opportunity</p>
+                         </div>
+                     </div>
+                     <div class="mockup-card" style="display: flex; flex-direction: column; min-height: 350px;">
+                         <span class="mockup-label" style="text-align: center; margin-bottom: auto;">08. Tri-Fold (Inside)</span>
+                         <div style="margin-top: auto; margin-bottom: auto;">
+                             <ul style="font-family: var(--font-body); font-size: 0.95rem; padding-left: 1rem; color: var(--text-primary); margin-top: 0;">
+                                 <li>Discover talented writers</li>
+                                 <li>Get high-quality content</li>
+                                 <li>Grow your brand voice</li>
+                             </ul>
+                             <p style="text-align: center; font-style: italic; color: var(--text-muted); margin: 0.5rem 0; font-size: 0.8rem;">— OR —</p>
+                             <ul style="font-family: var(--font-body); font-size: 0.95rem; padding-left: 1rem; color: var(--text-primary); margin-bottom: 0;">
+                                 <li>Showcase your writing</li>
+                                 <li>Get paid opportunities</li>
+                                 <li>Build your presence</li>
+                             </ul>
+                         </div>
+                     </div>
+                     <div class="mockup-card" style="text-align: center; display: flex; flex-direction: column; min-height: 350px;">
+                         <span class="mockup-label" style="margin-bottom: auto;">09. Tri-Fold (Back)</span>
+                         <div style="margin-top: auto; margin-bottom: auto;">
+                             <h3 style="font-size: 1.3rem; margin: 0 0 0.5rem 0;">Not another platform.</h3>
+                             <p style="font-family: var(--font-body); color: var(--text-muted); margin: 0; font-style: italic;">A system that actually connects.</p>
+                         </div>
+                     </div>
+                 </div>
+            </section>
+
+            <!-- Taglines -->
+            <section class="copy-block fade-in" style="margin-bottom: 5rem;">
+                <div class="mockup-card" style="text-align: center; padding: 5rem 2rem;">
+                    <span class="mockup-label">10. Core Taglines & Brand Voice</span>
+                    <div class="tagline-stack" style="font-family: var(--font-display); font-size: 2.2rem; line-height: 1.8; color: var(--text-primary); margin-top: 1rem;">
+                        <p style="margin: 0; opacity: 0.9;">Built for voices that deserve to be heard.</p>
+                        <p style="margin: 0; color: var(--text-muted);">Not just writing. Direction.</p>
+                        <p style="margin: 0; opacity: 0.5;">Talent shouldn’t stay hidden.</p>
+                        <p style="margin: 0; color: var(--text-accent);">Say it better. Or don’t say it at all.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="author-signature fade-in" style="margin-top: 5rem;">solivagant</div>
+        </article>
+    </main>
+
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">&copy; 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+    <button id="backToTop" class="back-to-top" title="Go to top">&uarr;</button>
+    <script src="editorial.js"></script>
+</body>
+</html>

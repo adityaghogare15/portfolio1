@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Ghogare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <style>
+        html, body {
+            min-height: 100vh;
+            background-color: var(--bg-primary);
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+        main {
+            flex: 1;
+        }
+        .split-hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 4rem;
+            min-height: 70vh;
+            padding-top: 5vh;
+        }
+        .hero-left {
+            flex: 1;
+            min-width: 300px;
+        }
+        .hero-right {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            justify-content: flex-end;
+        }
+        .hero-name {
+            font-family: var(--font-display);
+            font-size: 5.5rem;
+            font-weight: 500;
+            line-height: 1;
+            margin: 0 0 2rem 0;
+            color: var(--text-primary);
+        }
+        .hero-skills {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 3.5rem 0;
+            font-family: 'Courier Prime', monospace;
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            line-height: 2;
+        }
+        .hero-link {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--text-primary);
+            color: var(--bg-primary);
+            text-decoration: none;
+            font-family: var(--font-body);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            border-radius: 2px;
+            transition: opacity 0.3s ease;
+        }
+        .hero-link:hover {
+            opacity: 0.8;
+        }
+        .hero-image {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            object-fit: cover;
+            aspect-ratio: 4/5;
+            border-bottom: 5px solid var(--text-accent);
+            filter: grayscale(100%);
+            transition: filter 0.5s ease;
+        }
+        .hero-image:hover {
+            filter: grayscale(0%);
+        }
+
+        @media(max-width: 768px) {
+            .split-hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 3rem;
+                padding-top: 2rem;
+            }
+            .hero-name { font-size: 4rem; }
+            .hero-right { justify-content: center; }
+            .hero-skills { margin: 0 auto 3.5rem auto; display: inline-block; text-align: left; }
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar" id="myBar"></div></div>
+    <header class="site-header">
+        <a href="index.html" class="logo">solivagant</a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()" style="background:none; border:none; cursor:pointer; color:var(--text-primary); font-size: 1.2rem; display:flex; align-items:center;">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-container fade-in" style="max-width: 1200px; margin: 0 auto;">
+        <section class="split-hero">
+            <!-- Left Side: Name, Skills, Button -->
+            <div class="hero-left">
+                <h1 class="hero-name">Aditya<br>Ghogare</h1>
+                
+                <ul class="hero-skills">
+                    <!-- Edit these skills directly if they differ -->
+                    <li>— Systems Engineer</li>
+                    <li>— Literary Author</li>
+                    <li>— Digital Journalist</li>
+                </ul>
+
+                <a href="writing.html" class="hero-link">Read My Archive &rarr;</a>
+            </div>
+
+            <!-- Right Side: Photo -->
+            <div class="hero-right">
+                <img src="./profile.jpg.jpg" alt="Aditya Ghogare" class="hero-image" onerror="this.src='./edited_author_portrait.png'">
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" style="padding: 4rem 3rem; text-align: center; border-top: 1px solid var(--bg-secondary); margin-top: 5rem;">
+        <p style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); letter-spacing: 2px;">&copy; 2026 Aditya Ghogare / solivagant</p>
+    </footer>
+    <button id="backToTop" class="back-to-top" title="Go to top">&uarr;</button>
+    <script src="editorial.js"></script>
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+    </script>
+</body>
+</html>
